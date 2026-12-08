@@ -1,0 +1,30 @@
+model:
+  name: "microsoft/deberta-v3-base"
+  num_labels: 2
+  torch_dtype: "float32"
+
+data:
+  train_path: "data/train-00000-of-00001.parquet"
+  val_path: "data/validation-00000-of-00001.parquet"
+  test_path: "data/test-00000-of-00001.parquet"
+  text_column: "text"
+  label_column: "label"
+
+training:
+  max_length: 256
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 16
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-5
+  weight_decay: 0.01
+  num_train_epochs: 3
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  seed: 42
+  mixed_precision: "no"
+  output_dir: "models/baseline"
+
+evaluation:
+  threshold: 0.5
+  batch_size: 16
+  output_dir: "results"

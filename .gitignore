@@ -1,0 +1,42 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# Model checkpoints & weights
+models/*
+!models/README.md
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+outputs/
+checkpoint-*/
+best_checkpoint/
+
+# Raw dataset files
+data/*
+!data/README.md
+*.parquet
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

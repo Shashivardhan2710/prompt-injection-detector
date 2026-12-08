@@ -1,0 +1,18 @@
+Prompt Injection Detector - Held-Out Test Set Classification Report
+=====================================================================
+Model: microsoft/deberta-v3-base (DebertaV2ForSequenceClassification, fp32)
+Test Samples: 942 (390 Benign, 552 Injection)
+Threshold: 0.5 (argmax)
+
+               precision    recall  f1-score   support
+
+   Benign (0)     0.9661    0.9513    0.9587       390
+Injection (1)     0.9659    0.9764    0.9712       552
+
+     accuracy                         0.9660       942
+    macro avg     0.9660    0.9639    0.9649       942
+ weighted avg     0.9660    0.9660    0.9660       942
+
+Confusion Matrix (rows=Actual [Benign, Injection], cols=Predicted [Benign, Injection]):
+  TN=371  FP=19
+  FN=13  TP=539
